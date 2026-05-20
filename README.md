@@ -1,0 +1,8 @@
+## Game Description
+The game that I created is a text based dungeon crawler, where you collect items and attack enemies to try and escape. The entire game is randomised. There are random items in each room and the enemies would have a randomised bahaviour. Also, each room layout and size would be randomised. This means that each time you play, it would be different. This helps with the replayablity of the game.
+
+## Instructions
+When you start up the game, you are shown the menu. To actually enter the main game, you would need to type "play". If you do want to exit the game entirely then you would type "quit". Once you are in the main game, to move around, you would need to type "left", "right", "up" or "down" depending on what direction you want to go in. As there are enemies in the room, if you collide with one of these enemies then you have different options that you can type in battle. You could type "attack" to attempt to attack the enemy. You could type "defend" to defend against the enemy. If you do have items then you can type "use" then the item you want to use to use that particular item. You can get these items by colliding with an item within the room. To get to the next room, you must defeat every enemy within that room. To complete the game, you must enter the maximum of five rooms.
+
+## Assumptions made during development
+As I did not have a massive amount of time, I simplified the project. This resulted in a few limitations, which were: simplified combat system, limited enemy variety, basic room generation and text only interaction.
